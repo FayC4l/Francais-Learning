@@ -88,5 +88,6 @@ Code : `src/` (moteur en JavaScript sans framework, un seul fichier HTML produit
 (conjugueur, générateurs, anti-répétition, placement, SRS, correcteur) est dans `src/engine/`, `src/placement.js`,
 `src/srs.js` et `src/writing/`, et testé dans `tests/`.
 
-Licences des données et bibliothèques tierces : `THIRD_PARTY.md`. Les photos de famille et les vidéos privées ne sont
+Licence : le code et le contenu originaux sont sous licence MIT (`LICENSE`). Les données et bibliothèques tierces gardent
+leur propre licence (le dictionnaire `data/dict-fr.txt` reste sous CC BY-SA 4.0) : `THIRD_PARTY.md`. Les photos de famille et les vidéos privées ne sont
 jamais versionnées ni publiées (`.gitignore`).
